@@ -9,6 +9,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Changed
 
 - Replay Library treats patch 7.58hf1 as the current patch.
+- Replay Converter converts 7.58 and 7.57hf1 replays to 7.58hf1.
 
 ### Fixed
 
