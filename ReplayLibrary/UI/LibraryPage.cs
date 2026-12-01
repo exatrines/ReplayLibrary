@@ -1584,7 +1584,7 @@ internal sealed partial class MainWindow
     }
 
     private static string PatchLabel(string version) =>
-        version == "14251429" ? "7.58" : version == "14155597" ? "7.57hf1" : version;
+        version == "14363655" ? "7.58hf1" : version == "14251429" ? "7.58" : version == "14155597" ? "7.57hf1" : version;
 
     private static string FormatBuild(uint build) =>
         PatchLabel(build.ToString());

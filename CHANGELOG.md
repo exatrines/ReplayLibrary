@@ -4,7 +4,15 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
-## [Unreleased]
+## [0.1.7] - 2026-12-01
+
+### Changed
+
+- Replay Library treats patch 7.58hf1 as the current patch.
+
+### Fixed
+
+- Camera lock and character dummies apply only while a duty replay is playing.
 
 ## [0.1.6] - 2026-11-23
 

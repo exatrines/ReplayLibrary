@@ -93,7 +93,7 @@ internal sealed unsafe class EntityOverlay
     }
 
     private static bool CanApply() =>
-        IsLocalPlayerDrawable() && (!PlaybackService.IsPlaying || IsReplayUiReady());
+        PlaybackService.IsPlaying && IsLocalPlayerDrawable() && IsReplayUiReady();
 
     private void HideModels()
     {

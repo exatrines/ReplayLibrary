@@ -82,7 +82,7 @@ internal sealed unsafe class CameraLockService : IDisposable
 
     public void Update()
     {
-        if (!C.LockCamera)
+        if (!C.LockCamera || !PlaybackService.IsPlaying)
         {
             SetActive(false);
             return;
